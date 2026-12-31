@@ -14,7 +14,9 @@
 </div>
 
 ---
-
+## Demo en vivo
+- **Aplicación desplegada:** [https://historial-transacciones.vercel.app/](https://historial-transacciones.vercel.app/)
+- **Condiciones simuladas:** delay de 600 ms y 10 % de errores aleatorios para probar reintentos, estados vacíos y *skeleton loaders*.
 ## Descripción
 
 Interfaz de consulta de transacciones para operadores internos de un banco digital. Permite buscar movimientos por múltiples criterios, navegar resultados paginados y exportar los datos filtrados a CSV.
